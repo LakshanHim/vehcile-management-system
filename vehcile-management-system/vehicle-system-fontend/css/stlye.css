@@ -1,0 +1,51 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+.form-control {
+    background-color: white;
+    color: black;
+}
+
+.btn-primary,
+.btn-success,
+.btn-danger {
+    color: white;
+    border-color: white;
+}
+
+.btn-primary {
+    background-color: blue;
+}
+
+.btn-success {
+    background-color: green;
+}
+
+.btn-danger {
+    background-color: red;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #333;
+    text-align: left;
+}
+
+button {
+    margin-right: 10px;
+}
